@@ -1,11 +1,22 @@
+# Codemate
 
-  # Build Codemate Website
+An AI-powered developer collaboration and teammate-matching platform built to connect developers for hackathons, side projects, and technical builds.
 
-  This is a code bundle for Build Codemate Website. The original project is available at https://www.figma.com/design/VLp2ChkCttCGddXO0Bzw6I/Build-Codemate-Website.
+## Features
 
-  ## Running the code
+- **AI Teammate Matching:** Semantic skill analysis to pair developers based on complementary tech stacks and project goals.
+- **Real-Time Messaging:** Instant communication channels to coordinate ideas, share updates, and plan sprints.
+- **Hackathon & Event Discovery:** Browse upcoming hackathons and developer events with integrated location mapping.
+- **Tech Articles & Feed:** Share technical insights, project updates, and engineering resources with the community.
 
-  Run `npm i` to install the dependencies.
+## Tech Stack
 
-  Run `npm run dev` to start the development server.
-  
+- **Frontend:** React, TypeScript, Tailwind CSS, Vite
+- **Backend & Database:** Supabase
+- **AI Integration:** Google Gemini API
+
+## Running Locally
+
+1. Install dependencies:
+   ```bash
+   npm install
